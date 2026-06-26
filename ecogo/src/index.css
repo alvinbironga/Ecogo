@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* Brand green — sampled from the Ecogo logo */
+  --color-brand-green-50: #eefaea;
+  --color-brand-green-100: #ddf5d5;
+  --color-brand-green-200: #bbecab;
+  --color-brand-green-300: #99e282;
+  --color-brand-green-400: #71d750;
+  --color-brand-green-500: #3e9522;
+  --color-brand-green-600: #30741a;
+  --color-brand-green-700: #225313;
+  --color-brand-green-800: #14320b;
+  --color-brand-green-900: #071003;
+
+  /* Brand blue — sampled from the Ecogo logo */
+  --color-brand-blue-50: #e9f0fb;
+  --color-brand-blue-100: #d3e2f7;
+  --color-brand-blue-200: #a7c5f0;
+  --color-brand-blue-300: #7ba9e9;
+  --color-brand-blue-400: #4686e0;
+  --color-brand-blue-500: #17488e;
+  --color-brand-blue-600: #11366b;
+  --color-brand-blue-700: #0b2448;
+  --color-brand-blue-800: #061325;
+  --color-brand-blue-900: #010408;
+
+  /* Neutral scale used for premium, low-contrast surfaces */
+  --color-ink-50: #f7f8f7;
+  --color-ink-100: #eef0ee;
+  --color-ink-200: #dadedb;
+  --color-ink-300: #b7beb8;
+  --color-ink-400: #8a938b;
+  --color-ink-500: #636d64;
+  --color-ink-600: #4a534b;
+  --color-ink-700: #383f39;
+  --color-ink-800: #242825;
+  --color-ink-900: #141613;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-ink-800 antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-semibold tracking-tight text-ink-900;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+  .section-y {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+}
